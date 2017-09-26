@@ -141,7 +141,7 @@ Los ids disponibles son:
 
 ### Parámetros
 
-* **for_cpn**, permite eliminar el cache asociado a todos los usuarios de la empresa de un menu particular. Opciones 0 o 1.
+* **for_cpn**, permite eliminar el cache asociado a todos los usuarios de la empresa de un menu en particular. Para aplicar esta opción envía 1.
 
 ### Ejemplos
 
