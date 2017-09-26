@@ -1,0 +1,155 @@
+# GET menu
+
+* GET ```/v1/menu/:id.json``` retornará un menu específico.
+
+Los ids disponibles son: 
+
+* bs_mnu_main
+* bs_mnu_documents
+* bs_mnu_shipping
+* bs_mnu_stock
+* bs_mnu_reports
+
+## Ejemplos
+
+* GET ```/v1/menu/bs_mnu_main.json```
+
+### Respuesta
+
+```json
+[
+    {
+        "text": "Documentos",
+        "href": "/documents",
+        "submenu": []
+    },
+    {
+        "text": "Despacho",
+        "href": "/documents/shipping",
+        "submenu": []
+    },
+    {
+        "text": "Punto de Venta",
+        "href": "/mobile",
+        "submenu": []
+    },
+    {
+        "text": "Stock",
+        "href": "/admin/stock",
+        "submenu": []
+    },
+    {
+        "text": "Reportes",
+        "href": "/reports",
+        "submenu": []
+    }
+]
+```
+
+
+* GET ```/v1/menu/bs_mnu_stock.json```
+
+### Respuesta
+
+```json
+[
+    {
+        "text": "Reception",
+        "href": "/admin/stock/add_stock",
+        "submenu": []
+    },
+    {
+        "text": "Consumo",
+        "href": "/admin/stock/consumption",
+        "submenu": []
+    },
+    {
+        "text": "Inventario",
+        "href": "/admin/stock/inventory",
+        "submenu": []
+    },
+    {
+        "text": "Stock Critico",
+        "href": "",
+        "submenu": [
+            {
+                "text": "Configuracion",
+                "href": "/admin/config/critic_stock"
+            },
+            {
+                "text": "Dias de Stock",
+                "href": "/admin/stock/critic"
+            },
+            {
+                "text": "Importar",
+                "href": "/admin/imports/critic_stock"
+            }
+        ]
+    },
+    {
+        "text": "Stock Actual",
+        "href": "/reports/stock",
+        "submenu": []
+    },
+    {
+        "text": "Importar",
+        "href": "/admin/import/stock",
+        "submenu": []
+    },
+    {
+        "text": "Actualizar",
+        "href": "",
+        "submenu": [
+            {
+                "text": "Costos",
+                "href": "/admin/stock/cost_update"
+            },
+            {
+                "text": "Costos (Masivo)",
+                "href": "/admin/imports/cost"
+            },
+            {
+                "text": "Recepcion",
+                "href": "/admin/stock/edit_reception"
+            },
+            {
+                "text": "Stock",
+                "href": "/admin/stock/update_stock"
+            }
+        ]
+    },
+    {
+        "text": "Volver a Maestros",
+        "href": "/admin/maes",
+        "submenu": []
+    }
+]
+```
+
+
+# DELETE cache del menu
+
+* DELETE ```/v1/menu/cache/:id.json``` eliminara la version en cache asociada al menu.
+
+Los ids disponibles son: 
+
+* bs_mnu_main
+* bs_mnu_documents
+* bs_mnu_shipping
+* bs_mnu_stock
+* bs_mnu_reports
+
+### Parámetros
+
+* **for_cpn**, permite eliminar el cache asociado a todos los usuarios de la empresa de un menu particular. Opciones 0 o 1.
+
+### Ejemplos
+
+* DELETE ```/v1/menu/cache/bs_mnu_reports?for_cpn=1```
+
+### Respuesta
+```json
+{
+    "success": true
+}
+```
