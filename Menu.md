@@ -17,33 +17,36 @@ Los ids disponibles son:
 ### Respuesta
 
 ```json
-[
-    {
-        "text": "Documentos",
-        "href": "/documents",
-        "submenu": []
-    },
-    {
-        "text": "Despacho",
-        "href": "/documents/shipping",
-        "submenu": []
-    },
-    {
-        "text": "Punto de Venta",
-        "href": "/mobile",
-        "submenu": []
-    },
-    {
-        "text": "Stock",
-        "href": "/admin/stock",
-        "submenu": []
-    },
-    {
-        "text": "Reportes",
-        "href": "/reports",
-        "submenu": []
-    }
-]
+{
+    "code": 200,
+    "data": [
+        {
+            "text": "Documentos",
+            "href": "/documents",
+            "submenu": []
+        },
+        {
+            "text": "Despacho",
+            "href": "/documents/shipping",
+            "submenu": []
+        },
+        {
+            "text": "Punto de Venta",
+            "href": "/mobile",
+            "submenu": []
+        },
+        {
+            "text": "Stock",
+            "href": "/admin/stock",
+            "submenu": []
+        },
+        {
+            "text": "Reportes",
+            "href": "/reports",
+            "submenu": []
+        }
+    ]
+}
 ```
 
 
@@ -52,78 +55,81 @@ Los ids disponibles son:
 ### Respuesta
 
 ```json
-[
-    {
-        "text": "Reception",
-        "href": "/admin/stock/add_stock",
-        "submenu": []
-    },
-    {
-        "text": "Consumo",
-        "href": "/admin/stock/consumption",
-        "submenu": []
-    },
-    {
-        "text": "Inventario",
-        "href": "/admin/stock/inventory",
-        "submenu": []
-    },
-    {
-        "text": "Stock Critico",
-        "href": "",
-        "submenu": [
-            {
-                "text": "Configuracion",
-                "href": "/admin/config/critic_stock"
-            },
-            {
-                "text": "Dias de Stock",
-                "href": "/admin/stock/critic"
-            },
-            {
-                "text": "Importar",
-                "href": "/admin/imports/critic_stock"
-            }
-        ]
-    },
-    {
-        "text": "Stock Actual",
-        "href": "/reports/stock",
-        "submenu": []
-    },
-    {
-        "text": "Importar",
-        "href": "/admin/import/stock",
-        "submenu": []
-    },
-    {
-        "text": "Actualizar",
-        "href": "",
-        "submenu": [
-            {
-                "text": "Costos",
-                "href": "/admin/stock/cost_update"
-            },
-            {
-                "text": "Costos (Masivo)",
-                "href": "/admin/imports/cost"
-            },
-            {
-                "text": "Recepcion",
-                "href": "/admin/stock/edit_reception"
-            },
-            {
-                "text": "Stock",
-                "href": "/admin/stock/update_stock"
-            }
-        ]
-    },
-    {
-        "text": "Volver a Maestros",
-        "href": "/admin/maes",
-        "submenu": []
-    }
-]
+{
+    "code": 200,
+    "data": [
+        {
+            "text": "Recepcion",
+            "href": "/admin/stock/add_stock",
+            "submenu": []
+        },
+        {
+            "text": "Consumo",
+            "href": "/admin/stock/consumption",
+            "submenu": []
+        },
+        {
+            "text": "Inventario",
+            "href": "/admin/stock/inventory",
+            "submenu": []
+        },
+        {
+            "text": "Stock Critico",
+            "href": "",
+            "submenu": [
+                {
+                    "text": "Configuracion",
+                    "href": "/admin/config/critic_stock"
+                },
+                {
+                    "text": "Dias de Stock",
+                    "href": "/admin/stock/critic"
+                },
+                {
+                    "text": "Importar",
+                    "href": "/admin/imports/critic_stock"
+                }
+            ]
+        },
+        {
+            "text": "Stock Actual",
+            "href": "/reports/stock",
+            "submenu": []
+        },
+        {
+            "text": "Importar",
+            "href": "/admin/import/stock",
+            "submenu": []
+        },
+        {
+            "text": "Actualizar",
+            "href": "",
+            "submenu": [
+                {
+                    "text": "Costos",
+                    "href": "/admin/stock/cost_update"
+                },
+                {
+                    "text": "Costos (Masivo)",
+                    "href": "/admin/imports/cost"
+                },
+                {
+                    "text": "Recepcion",
+                    "href": "/admin/stock/edit_reception"
+                },
+                {
+                    "text": "Stock",
+                    "href": "/admin/stock/update_stock"
+                }
+            ]
+        },
+        {
+            "text": "Volver a Maestros",
+            "href": "/admin/maes",
+            "submenu": []
+        }
+    ]
+}
 ```
 
 
@@ -150,6 +156,9 @@ Los ids disponibles son:
 ### Respuesta
 ```json
 {
-    "success": true
+    "code": 200,
+    "data": {
+        "success": true
+    }
 }
 ```
