@@ -132,6 +132,33 @@ Los ids disponibles son:
 }
 ```
 
+# GET el dominio del dueño de una ruta de menú
+
+* GET ```/v1/menu/owner/:id.json``` 
+
+Los ids disponibles son: 
+
+* bsale
+* market
+* loyalty
+* document
+* dte
+
+## Ejemplos
+
+* GET ```/v1/menu/owner/market.json```
+
+### Respuesta
+
+```json
+{
+   "code": 200,
+   "data": {
+       "domain": "https://landing.bsalemarket.com"
+   }
+}
+```
+
 
 # DELETE cache del menu
 
