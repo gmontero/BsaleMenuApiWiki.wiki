@@ -9,6 +9,7 @@ Los ids disponibles son:
 * bs_mnu_shipping
 * bs_mnu_stock
 * bs_mnu_reports
+* bs_mnu_online_store
 
 ## Ejemplos
 
@@ -171,6 +172,7 @@ Los ids disponibles son:
 * bs_mnu_shipping
 * bs_mnu_stock
 * bs_mnu_reports
+* bs_mnu_online_store
 
 ### Parámetros
 
@@ -178,7 +180,29 @@ Los ids disponibles son:
 
 ### Ejemplos
 
-* DELETE ```/v1/menu/cache/bs_mnu_reports?for_cpn=1```
+* DELETE ```/v1/menu/cache/bs_mnu_reports```
+
+### Respuesta
+```json
+{
+    "code": 200,
+    "data": {
+        "success": true
+    }
+}
+```
+
+# DELETE cache de todos los menus de una empresa
+
+* DELETE ```/v1/menu/cache/all.json?cpn=CPN_ID``` eliminara la version en cache.
+
+### Parámetros
+
+* **cpn_id**, Enviar el cpn asociado a la empresa.
+
+### Ejemplos
+
+* DELETE ```/v1/menu/cache/all.json?cpn=2```
 
 ### Respuesta
 ```json
